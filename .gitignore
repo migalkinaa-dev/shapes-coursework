@@ -1,0 +1,9 @@
+build*/
+*.o
+*.user
+Makefile
+.qmake.stash
+moc_*.cpp
+qrc_*.cpp
+shapes.db
+shapes_coursework
